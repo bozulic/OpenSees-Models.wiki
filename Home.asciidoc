@@ -1,0 +1,14 @@
+This repository contains a database of masonry buildings, both in unreinforced and strengthened condition. 
+The numerical modeling is performed in open-source software OpenSees and models are available in the .ifc and as input code in .tcl formats. Recently developed 3D macroelement formulation (by Vanin et al. (2019)), that can capture both in-plane and out-of-plane response, is used in the frame of Equivalent Frame Approach.
+Buildings are selected in such a way, to include various specific features that could affect their seismic response. Numerical models represent either existing buildings (with real dimensions), examples found in literature (shake table tests) or samples that represent typical configurations that could be found throughout Europe. Where possible, the numerical results are validated against experimental ones. 
+
+* Geometry – multiple floors, irregular floor plan (torsional effects)
+* Walls – single leaf, 3leaf, strengthened walls
+* Materials – stone masonry, brick masonry (modern)
+* Floors – flexible, stiff
+* Strengthening – Tie rods, increased stiffness of floors, improved wall-to-wall connection / slab-to-wall
+
+
+Results: Pushover, Time history
+
+
